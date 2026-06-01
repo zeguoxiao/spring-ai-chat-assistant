@@ -1,0 +1,13 @@
+
+
+server:
+  port: 8080
+
+spring:
+  application:
+    name: spring-ai-chat-assistant
+
+ollama:
+  # Ollama 服务地址（localhost = 本机）
+  base-url: http://localhost:11434
+  model: qwen2.5-coder:3b

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>智能问答助手 - Spring AI</title>
+    <!-- 引入样式文件 -->
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <div class="header">
+        <h1>🤖 智能问答助手</h1>
+        <span class="subtitle">基于 Spring AI + Ollama</span>
+    </div>
+
+    <!-- 消息显示区域 -->
+    <div class="chat-container" id="chatContainer">
+        <!-- 欢迎消息 -->
+        <div class="message assistant">
+            <div class="message-content">
+                你好！我是你的智能问答助手 👋<br><br>
+                我基于 Spring AI 框架和 Ollama 本地大模型运行。<br>
+                你可以问我任何问题，试试看吧！
+            </div>
+        </div>
+    </div>
+
+    <!-- 底部输入区域 -->
+    <div class="input-area">
+        <div class="input-wrapper">
+            <textarea 
+                id="messageInput" 
+                placeholder="输入你的问题... (Enter 发送, Shift+Enter 换行)"
+                rows="1"
+            ></textarea>
+            <button id="sendBtn" onclick="sendMessage()">
+                <span id="sendText">发送</span>
+                <span id="sendLoading" style="display:none;">⏳</span>
+            </button>
+        </div>
+        <div class="input-hint">
+            当前模型: Ollama | 
+            <button class="new-chat-btn" onclick="newChat()">🆕 新对话</button>
+        </div>
+    </div>
+
+    <!-- 引入 JavaScript 文件 -->
+    <script src="/js/chat.js"></script>
+</body>
+</html>

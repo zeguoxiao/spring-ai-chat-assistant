@@ -1,0 +1,17 @@
+# Maven 构建产物
+target/
+
+# IDEA 项目文件
+.idea/
+*.iml
+
+# 编译产物
+*.class
+*.jar
+
+# 日志文件
+*.log
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
